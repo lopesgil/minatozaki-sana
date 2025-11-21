@@ -1,0 +1,21 @@
+.fragment.blur {
+    filter: blur(5px);
+}
+.fragment.grayscale {
+    filter: grayscale(100%);
+}
+.fragment.sepia {
+    filter: sepia(100%);
+}
+.fragment.blur.visible {
+    filter: none;
+    transition: filter 0.5s ease-in-out;
+}
+.fragment.grayscale.visible {
+    filter: none;
+    transition: filter 0.5s ease-in-out;
+}
+.fragment.sepia.visible {
+    filter: none;
+    transition: filter 0.5s ease-in-out;
+}
